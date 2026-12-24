@@ -1,0 +1,34 @@
+{
+  "sites": [
+    {
+      "key": "smart-py-py_ytb",
+      "name": "py_ytb",
+      "type": 3,
+      "api": "./py/py_ytb.py",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "smart-py-py_可可影视",
+      "name": "py_可可影视",
+      "type": 3,
+      "api": "./py/py_可可影视.py",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "smart-py-py_黄果短剧2",
+      "name": "py_黄果短剧2",
+      "type": 3,
+      "api": "./py/py_黄果短剧2.py",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    }
+  ]
+}
